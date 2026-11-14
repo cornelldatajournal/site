@@ -139,15 +139,15 @@ const teamMembers: TeamMember[] = [
         color: "bg-[#F0E5FF]",
         bio: "She has been to 15 countries."
     },
-    {
-        name: "Jason Wang",
-        role: "Analyst",
-        class: "2027",
-        major: "Computer Science",
-        image: "/team/FA26/webp/Jason_Wang.webp",
-        color: "bg-[#E5E7FF]",
-        bio: "He drinks 200% the daily water intake of the average American."
-    },
+    // {
+    //     name: "Jason Wang",
+    //     role: "Analyst",
+    //     class: "2027",
+    //     major: "Computer Science",
+    //     image: "/team/FA26/webp/Jason_Wang.webp",
+    //     color: "bg-[#E5E7FF]",
+    //     bio: "He drinks 200% the daily water intake of the average American."
+    // },
     {
         name: "Maylani Lee",
         role: "Project Lead",
