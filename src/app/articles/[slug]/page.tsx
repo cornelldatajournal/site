@@ -7,6 +7,7 @@ import { ImageLoader } from '@/components/images/ImageLoader';
 import { ArticlePlotsProvider } from '@/contexts/ArticlePlotsContext';
 import { notFound } from 'next/navigation';
 import remarkGfm from 'remark-gfm';
+import { redirect } from 'next/navigation'
 
 export async function generateStaticParams() {
     const articles = await getAllArticles();
@@ -63,6 +64,11 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
 
     if (!article) {
         notFound();
+    }
+
+    // if the article is externally hosted, redirect to it if the /articles/[slug]/ is clicked on
+    if (article.external_link) {
+        redirect(article.external_link)
     }
 
     // Default empty plots if no plots file exists
