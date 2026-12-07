@@ -40,7 +40,7 @@ export default function AboutPage() {
                         <h1 className="font-eb-garamond text-2xl">What is <i>CDJ</i>?</h1>
                     </CardHeader>
                     <CardContent className="font-space-grotesk">
-                        Founded in Fall 2020, the <i>Cornell Data Journal</i> is an online investigative journalism publication featuring data visualization, data communication, and interdisciplinary research pieces.
+                        Founded in Fall 2020, the <i>Cornell Data Journal</i> is an online journalism publication featuring data visualization, data communication, and interdisciplinary research pieces.
                     </CardContent>
                 </Card>
 
