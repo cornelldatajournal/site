@@ -63,7 +63,7 @@ export function ArticleLayout({ article, children }: ArticleLayoutProps) {
             </div>
             <div className="flex flex-col gap-4">
               <h1 className="text-5xl mb-2 font-eb-garamond">{article.title}</h1>
-              <h2 className="text-xl mb-4 font-space-mono">{article.description}</h2>
+              <h2 className="text-xl pb-4 font-space-mono border-b-2">{article.description}</h2>
               <div className="flex gap-2 font-eb-garamond">
                 <span className="text-md">
                   By {article.author.join(', ')}
