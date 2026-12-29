@@ -37,7 +37,7 @@ const components = {
         return isFootnotes ? <a
             className="text-gray-700 dark:text-gray-700 decoration-underline" {...props}
         >[{props.children}]</a> : <a
-            className="text-violet-600 hover:text-violet-800 dark:text-violet-600 dark:hover:text-violet-800 decoration-wavy" {...props}
+            className="text-violet-600 hover:text-violet-800 dark:text-violet-600 dark:hover:text-violet-800 decoration-underline" {...props}
         />
     },
     // Style footnotes

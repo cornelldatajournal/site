@@ -117,10 +117,12 @@ A diagram from "Attention Is All You Need" that illustrates the composition of a
 </div>
 The output of this multi-head attention block is added into the original encodings (and normalized), as a way to update them with additional context. Following that addition, the data is then transformed via another set of steps, known as a feed-forward layer, which consists of a linear layer that increases the dimensionality of the data (specifically to 4 times the embedding size), some *activation* function that transforms the linear layer's output in a non-linear way, and yet another linear layer that brings the dimensionality of the data back down, before it is again added back to the inputs of the feed-forward layer, and normalized. It is these feed-forward layers that make up the majority of the parameters within a transformer model, which now looks like this:
 
+<div className="flex mx-auto max-w-[92vw] w-[65%]">
 <ImageLoader
     imagePath="public/images/SP26/blocks-of-gpt/webp/transformer_block_ffn.webp"
     alt="The transformer block, from 'Attention Is All You Need,' and its corresponding Feed Forward Network."
 />
+</div>
 <div className="text-xs mt-[-20px] text-gray-400">
 The transformer block, from "Attention Is All You Need," and its corresponding Feed Forward Network.
 </div>
@@ -159,10 +161,9 @@ The context window for each iteration of the GPT model. *Image by Nikhil Chincha
 </div>
 After predicting a single token, the model simply shifts the context window one token over, and repeats the prediction process, now trying to predict the next token. In the setting of a chatbot, that context window starts with a system prompt that gives the AI an appropriate setting from which to proceed. The system prompt is also where the model can be given a "personality" or told to avoid mentioning certain topics or words. For instance, if the user asked "What is the answer to the ultimate question of life, the universe, and everything?" that would be brought to the model prepended with an additional prompt that explains the situation:
 
-<div className="ml-8">
+<div className="border-l-4 pl-6 ml-2 border-gray-300">
 *System prompt: You are ChatGPT, a Large Language Model built by OpenAI that answers user questions in a helpful and concise way.*
-</div>
-<div className="ml-8">
+
 *User prompt: What is the answer to the ultimate question of life, the universe, and everything?*
 </div>
 
@@ -182,20 +183,23 @@ RLHF follows a similar structure, only in this case, the model is the one genera
 
 After those adjustments to GPT-3, OpenAI released GPT-3.5---ChatGPT---to the public, on November 30, 2022.
 
+<div className="flex mx-auto max-w-[92vw] w-[65%]">
 <ImageLoader
     imagePath="public/images/SP26/blocks-of-gpt/webp/tweet.webp"
     alt="Twitter/X"
 />
+</div>
 
 Five days after that tweet, ChatGPT would have 1 million [users](https://www.euronews.com/next/2023/11/30/chatgpt-a-year-on-3-ways-the-ai-chatbot-has-completely-changed-the-world-in-12-months).
 
 One month later, it would surpass 100 million monthly users, making it the fastest growing internet application [ever](https://www.theguardian.com/technology/2023/feb/02/chatgpt-100-million-users-open-ai-fastest-growing-app). After another three weeks, a prompt directly from the model would grace the cover of Time magazine.
 
+<div className="flex mx-auto max-w-[92vw] w-[65%]">
 <ImageLoader
     imagePath="public/images/SP26/blocks-of-gpt/webp/time.webp"
     alt="The February 27/March 6, 2023 issue of Time Magazine."
 />
-
+</div>
 <div className="text-xs mt-[-20px] text-gray-400">
 The February 27/March 6, 2023 issue of Time Magazine.
 </div>
@@ -205,7 +209,7 @@ Not much more needs to be stated about the success of ChatGPT---if you've read t
 
 As Generative AI began to take over the tech world, and other companies began publishing their own models, OpenAI made the decision that their release of GPT-4 in March 2023 would now hide the model specs that were shared about previous versions. That meant the model architecture, training data, or parameter counts were now no longer publicly available. In their [own words](https://arxiv.org/pdf/2303.08774):
 
-<div className="ml-8">
+<div className="border-l-4 pl-6 ml-2 border-gray-300">
 *"Given both the competitive landscape and the safety implications of large-scale models like GPT-4, this report contains no further details about the architecture (including model size), hardware, training compute, dataset construction, training method, or similar."*
 </div>
 
