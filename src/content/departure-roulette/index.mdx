@@ -1,0 +1,122 @@
+---
+title: "Departure Roulette"
+description: "With the right choices, you can tip the odds of not getting a delayed flight in your favor."
+author: ["Kayla Amkraut", "Abby Childs", "Amanda Harmon", "Sanithu Mohottige"]
+editors: ["Jenny Williams", "Nikhil Chinchalkar"]
+publishedDate: "2026-12-30"
+section: "Culture"
+image_path: "public/images/FA26/departure-roulette/thumb.webp"
+layout: "image"
+order: 0
+thumbnailCredit: "Melody Qian"
+---
+
+Have you ever arrived three hours early to the airport for a long-awaited flight, only to find out it has been delayed? Or perhaps you had your perfectly planned flight itinerary ruined by a missed connection caused by a delay. Airport delays are, unfortunately, a common experience contributing to piles of stress and frantic rescheduling each year. In the second quarter of 2025, nearly 25% of flights did not arrive until 15 minutes after their scheduled landing time. This was the highest percentage of delayed flights since 2014!
+
+Nobody will blame you for your anger and frustration, but what can you target your frustration at? Good question! Many people consider flight delays to be based on luck, but there are many predictable trends you can use to limit your chances of unforeseen delays. To help you navigate these trends, we analyzed key factors related to flight delays, including airline, departure hour, and season. Keep these in mind before you schedule your next, well-deserved vacation.
+
+
+## Which Predictors Matter Most?
+
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/feature_importance.png"
+    alt=""
+/>
+
+To better understand the variables associated with flight delays, we analyzed chronically delayed flights, defined as flights with more than 50% delayed arrivals of more than 30 minutes from August 2025 through July 2026. We compiled our data from the Bureau of Transportation Statistics. We examined five potential predictors of flight delays: airline, month, departure hour, departure city, and total flight operations.
+
+Through feature importance analysis, which gives a score to each variable based on how much they contribute to our predictive power for flight delays, we found airline to be the most important predictor, with an importance score of approximately 42. This is nearly double that of the second most important variable, month, with a score of 23. Departure hour and departure city have similar importance scores of approximately 14 and 13, respectively. Lastly, total flight operations has the lowest importance score of approximately 8.
+
+These results indicate that the airline organizing a flight is more informative of flight delay duration than when or where the flight is scheduled. Then again, feature importance does not necessarily signal causal effect. To gain a better understanding of the intricate relationship between flight delays and these predictors, we explored how delay patterns vary across airlines, scheduled departure hours, and airports.
+
+## Delays by Airline
+
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/delay_by_airline.png"
+    alt=""
+/>
+
+To better grasp the relationship between airline and flight delays, we next examined differences in delay frequency and severity across carriers. The visualization compares each airline's average percentage of delayed flights with its average delay duration in minutes. 
+
+One of the most fascinating findings from this graph is that the percentage of delayed flights and the average delay duration have a slight negative relationship, meaning that airlines with the highest frequency of delays do not necessarily have the longest delays. 
+
+For instance, Southwest and Alaska have some of the highest frequencies for the average percentage of flights delayed, 62% and 64%, respectively. However, both of their average delay durations are under 79 minutes. In contrast, American and United have an average percentage of flights delayed of around 59%, but their average delay durations are approximately 117 and 114 minutes, respectively.
+
+These differences demonstrate the importance of distinguishing between delay frequency and delay severity. Two airlines may experience delays at similar rates, but passengers could face very different waiting times depending on the carrier.
+
+## Delays by Departure Hour
+
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/delay_by_departure_hour.png"
+    alt=""
+/>
+
+Beyond airline choice, the time of day a flight departs may also be associated with its delay duration. To investigate this relationship, we calculated the average delay in minutes for flights scheduled to depart during each hour of the day.
+
+The results show that overnight flights experience greater delays than flights with daytime departures. Flights scheduled between midnight and 5 AM experience some of the longest average delays, reaching up to 170 minutes. In comparison, flights departing at more typical operating hours have more consistent average delays.
+
+We must consider that the unusually high values during overnight hours may be skewed because fewer flights are scheduled at those times. Any extreme delay in our dataset during those hours could disproportionately affect the average. Nonetheless, departure hour appears to be associated with delay severity, with more pronounced effects occurring overnight and in the early morning.
+
+## Delays by Airport
+
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/delay_by_airport.png"
+    alt=""
+/>
+
+Finally, we examined how average delay duration varies by origin airport. The visualization displays the 15 airports with the longest average delays among the chronically delayed routes included in our dataset.
+
+Traverse City (TVC) has the highest average delay, at approximately 192 minutes, followed by Knoxville (TYS) at 160 minutes and Jackson Hole (JAC) at 151 minutes. Other airports with particularly long average delays include Sioux Falls (FSD), Des Moines (DSM), and Aspen (ASE).
+
+Interestingly, several smaller regional airports appear near the top of the ranking, rather than the nation's largest and busiest airports. Smaller airports may face increased operational constraints, including limited flight schedules, fewer alternative aircrafts or crew members, and a greater sensitivity to overall flight interruptions.
+
+However, major airports are not absent from the rankings. Both Washington Dulles (IAD) and Chicago O'Hare (ORD) also appear in the list of airports with the longest average delays in our dataset, at approximately 133 and 124 minutes, respectively. This shows that sizable delays occur at airports of all sizes.
+ 
+## Seasonal Variations in Airport Delays
+
+Our analyses show airlines to be the strongest predictor of delay rates, however, we also wanted to see how geographic and environmental factors contribute to the variance of delay rates across flights. Seasonal changes in airport delays across all airlines are evident in maps, such as the ones below:
+
+<div className="flex">
+<div className="text-center">
+Winter
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/q4.png"
+    alt=""
+    className="mt-[-30px]"
+/>
+</div>
+<div className="text-center">
+Spring
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/q1.png"
+    alt=""
+    className="mt-[-30px]"
+/>
+</div>
+</div>
+<div className="flex mt-[-30px]">
+<div className="text-center">
+Summer
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/q3.png"
+    alt=""
+    className="mt-[-30px]"
+/>
+</div>
+<div className="text-center">
+Fall
+<ImageLoader
+    imagePath="public/images/FA26/departure-roulette/q2.png"
+    alt=""
+    className="mt-[-30px]"
+/>
+</div>
+</div>
+
+The period during which delays are the highest is summer, with almost all major airports having delay rates of at least 25%. Fall tends to be the season with the lowest delay rates. Airports tend to suffer from higher delay rates in summer and winter predominantly due to the increased travel traffic during the holiday seasons.
+
+## Conclusion
+
+While airport delays may seem like a gamble every trip, closer analysis of distinct flight features reveals these factors are not as random as one might expect. The chosen airline, airport, departure time, and departure season all factor uniquely into defining delay time and frequency. 
+
+Our research aims to guide travelers towards educated decision-making as they choose their travel itinerary. If we had the opportunity to continue our research further, potential next steps would be to create an interactive flight platform to help users pick optimal flights, as well as expand our research into delay patterns for international flights.
