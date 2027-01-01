@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { getAllArticles } from '@/lib/articles';
 
+const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
+
 export default async function ArticleListPage() {
     const articles = (await getAllArticles()).filter((article) => article.order !== -1);
 
@@ -31,7 +33,7 @@ export default async function ArticleListPage() {
                                             {article.title}
                                         </h3>
                                         <div className="flex items-center gap-4 text-sm text-neutral-500 font-helvetica">
-                                            <span>By {article.author.join(', ')}</span>
+                                            <span>By {authorFormat.format(article.author)}</span>
                                         </div>
                                     </div>
                                     <div className="text-sm text-neutral-500 font-space-grotesk">

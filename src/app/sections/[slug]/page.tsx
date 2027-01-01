@@ -2,6 +2,8 @@ import { getAllArticles } from '@/lib/articles';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 
+const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
+
 export async function generateStaticParams() {
     const sections = ["environment", "culture", "politics", "finance", "health"];
     return sections.map((section) => ({ slug: section }));
@@ -59,7 +61,7 @@ export default async function SectionPage({ params }: SectionPageProps) {
                                                     {article.title}
                                                 </h3>
                                                 <div className="flex items-center gap-4 text-sm text-neutral-500 font-helvetica">
-                                                    <span>By {article.author.join(', ')}</span>
+                                                    <span>By {authorFormat.format(article.author)}</span>
                                                 </div>
                                             </div>
                                             <div className="text-sm text-neutral-500 font-space-grotesk">

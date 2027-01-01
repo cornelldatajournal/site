@@ -12,6 +12,8 @@ interface Reference {
   text: string;
 }
 
+const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
+
 export function ArticleLayout({ article, children }: ArticleLayoutProps) {
   const [references, setReferences] = useState<Reference[]>([]);
   const articleRef = useRef<HTMLDivElement>(null);
@@ -66,12 +68,12 @@ export function ArticleLayout({ article, children }: ArticleLayoutProps) {
               <h2 className="text-xl pb-4 font-space-mono border-b-2">{article.description}</h2>
               <div className="flex gap-2 font-eb-garamond">
                 <span className="text-md">
-                  By {article.author.join(', ')}
+                  By {authorFormat.format(article.author)}
                 </span>
               </div>
               <div className="flex gap-2 font-eb-garamond">
                 <span className="text-md">
-                  Edited by {article.editors.join(', ')}
+                  Edited by {authorFormat.format(article.editors)}
                 </span>
               </div>
             </div>
@@ -90,7 +92,7 @@ export function ArticleLayout({ article, children }: ArticleLayoutProps) {
                 {references.map((ref) => (
                   <div id={ref.id} key={ref.id} className="font-space-mono text-sm">
                     <div className="flex gap-4">
-                      <span className="font-bold shrink-0">[{ref.id.replace('footnote-','')}]</span>
+                      <span className="font-bold shrink-0">[{ref.id.replace('footnote-', '')}]</span>
                       <span className="text-neutral-600 dark:text-neutral-400 break-all overflow-wrap-anywhere">{ref.text}</span>
                     </div>
                   </div>
