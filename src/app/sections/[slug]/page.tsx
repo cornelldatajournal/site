@@ -1,8 +1,7 @@
 import { getAllArticles } from '@/lib/articles';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-
-const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
+import { authorFormat } from '@/lib/utils';
 
 export async function generateStaticParams() {
     const sections = ["environment", "culture", "politics", "finance", "health"];

@@ -1,6 +1,7 @@
 "use client"
 import React, { useEffect, useState, useRef } from 'react';
 import { Article } from '@/types';
+import { authorFormat } from '@/lib/utils'
 
 interface ArticleLayoutProps {
   article: Article;
@@ -11,8 +12,6 @@ interface Reference {
   id: string;
   text: string;
 }
-
-const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
 
 export function ArticleLayout({ article, children }: ArticleLayoutProps) {
   const [references, setReferences] = useState<Reference[]>([]);

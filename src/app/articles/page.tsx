@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { getAllArticles } from '@/lib/articles';
-
-const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
+import { authorFormat } from '@/lib/utils';
 
 export default async function ArticleListPage() {
     const articles = (await getAllArticles()).filter((article) => article.order !== -1);

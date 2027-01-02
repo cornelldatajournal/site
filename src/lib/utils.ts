@@ -12,3 +12,5 @@ export function formatDate(date: string) {
     day: 'numeric'
   });
 }
+
+export const authorFormat = new Intl.ListFormat('en', { type: 'conjunction', style: 'long' })
