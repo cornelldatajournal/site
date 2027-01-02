@@ -1,0 +1,415 @@
+---
+title: "Comparing Cosmic Celebrities"
+description: "What transforms an object from a speck in the sky to a celestial icon?"
+author: ["Elinor Tu", "Sophia Wang", "Maya Dixit", "Emmett Ferguson", "Saanvi Movva"]
+editors: ["Jenny Williams", "Nikhil Chinchalkar"]
+publishedDate: "2027-01-01"
+section: "Environment"
+image_path: "public/images/FA26/collegetown-restaurants/thumb.webp"
+layout: "image"
+order: 0
+thumbnailCredit: "Melody Qian"
+---
+
+## Introduction 
+
+*Why are things popular?* Is it a bright color, unique shape, striking portrait, or some intangible hook that attracts us? We may define beauty differently, but despite our preferences, do we tend to chase patterns that reveal common inclinations in our perception? Through astronomy, we hope to understand what influences popularity. 
+
+From ancient star charts to the night sky above rural scapes, we have been entranced by the universe’s stunning colors, appearances, and forms. Some celestial bodies are more colorful than others; some are more researched than others; some are more Earth-like than others. Some objects are bound to be studied more with our astronomers, resources, and attention devoted to those select few objects. *So, what makes an astronomical body popular?*
+
+Popularity is complicated, though; how do you compare objects routinely boasting thousands of views to ones with momentary spotlight? [The Lemon Slice Nebula](https://www.astronomy.com/science/lemon-slice-nebula/), which was named after a discolored image, has two views depending on which imaging technique is used. Its viewcounts spiked by over 200% on a random Wednesday, and its name is more memorable than another nebula like SNR G126.2+01.6. So, how should we measure its popularity? 
+
+<div className="flex">
+<div className="text-xs text-center mt-[-20px] text-gray-400 mr-2">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_1.png"
+    alt=""
+/>
+Fig. 1: False-color Image of Lemon Slice Nebula
+</div>
+<div className="text-xs text-center mt-[-20px] text-gray-400 ml-2">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_2.png"
+    alt=""
+/>
+Fig. 2: Lemon Slice Nebula
+</div>
+</div>
+
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_3.png"
+    alt=""
+/>
+Fig. 3: SNR G126.2+01.6
+</div>
+
+We quantified an object’s popularity through the number of views its Wikipedia page received over the past 6 years through [pageview analytics](https://pageviews.wmcloud.org/). We analyzed how physical properties, astronomical events, and media attention impacted various objects’ popularities through frequency, consistency, and spikes in viewcounts. 
+
+Our investigation initially considered tangible factors: image coloring, object names, and physical properties. After, we guided our research through more ephemeral factors: manually selecting Science Olympiad[^1] seasons, graphs for objects with ‘spikes,’[^2] and Social Media posts[^3]. Using these methods, we deciphered which types of events or content bolstered popularity and why.
+
+Our research hit many roadblocks—every one explanation had exceptions and many objects did not have enough data sets—but pulling apart the data revealed some surprising results. 
+
+So, *what makes an object a celestial celebrity?* It's complicated. 
+
+## Statics
+
+Under the impression that descriptive characteristics alone divulged popularity, we explored popularity through three categories: image colors, object names, and physical properties. 
+
+### Color
+
+Our popularity palette began with images: *do the color and brightness of objects in images impact their popularities?* Intuitively, it seemed that more colorful and brighter objects would attract more people than dull, uninteresting objects. We quantified colors with a method proposed by David Hasler and Sabine Süsstruck ([2003](https://www.researchgate.net/publication/243135534_Measuring_colorfulness_in_natural_images)) that represented the "colorfulness" of an image with a single number.
+
+Contrary to our intuition, the most popular objects are not necessarily colorful, and colorful objects are not necessarily popular. 
+
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_4.png"
+    alt=""
+/>
+Fig. 4: Wikipedia Page Views of Stars vs Their Relative Colorfulness
+</div>
+
+The most impactful feature from the data above—which would go on to impact the rest of our analysis—is that most objects had an insignificant amount of views compared to a select few. 
+
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+<div className="flex">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_5.1.png"
+    alt=""
+    className=""
+/>
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_5.2.png"
+    alt=""
+    className="ml-2"
+/>
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_5.3.png"
+    alt=""
+    className="ml-2"
+/>
+</div>
+Fig. 5: From left to right, sky surveys of Sirius, Betelgeuse, and Proxima Centauri, some of the most popular and viewcount-dominating stars we researched.
+</div>
+
+While the data painted a different picture than we anticipated, we observed that stars with homogenous, dull colors are unpopular. No celestial celebrity had a colorfulness rating below 33, the threshold Hasler and Süsstruck set for "moderately colorful." Ultimately, color is a weak predictor of celestial popularity, but perhaps the designations or names *we* apply better predict how popular an object is. 
+
+### Name
+
+We continued codifying celestial popularity through how scientists give objects identity: names. We assumed objects with shorter, more unique names (which would include notable objects like Mars and Polaris) are more popular than objects with longer designations (like HD 10180 or GJ 1061b) because they are more likely to be remembered or notable.
+
+Studying asteroids, stars, and exoplanets, a select few ‘popular’ objects strongly skew the data. Two asteroids with 5 character names dominated popularity: Ceres and Vesta[^4]. Though, even when excluding Ceres and Vesta, we *do* see the pattern our intuition guided us to: more popular objects had shorter names and objects only with designations (often 7-10 characters) appeared to be less popular than ones with common names.
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_6.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 6: Wikipedia Page Views of Asteroids vs Name Length
+</div>
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_7.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 7: Wikipedia Page Views of Asteroids vs Name Length Without Ceres and Vesta
+</div>
+
+With stars, the data present a similar result: Proxima Centauri, one of the most popular stars in our galaxy, inflates the viewcounts. Betelgeuse has a similar effect on the 10-character name viewcount averages[^5]. Yet, even without the largest outliers, there is no obvious trend between views and star name length. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_8.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 8: Wikipedia Page Views of Stars vs Name Length
+</div>
+
+Unlike stars and asteroids, there was no extreme outlier in the exoplanet dataset, but there was still no particular character count dominating popularity. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_9.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 9: Wikipedia Page Views of Exoplanets vs Name Length
+</div>
+
+Although asteroids with shorter names tend to be more popular, asteroids account for only a quarter of all astronomical bodies in our dataset, and this correlation is not seen in stars nor exoplanets. Consequently, we can’t conclude that there is a strong relationship between name length and popularity. Astronomers and organizations alike tend to name more interesting bodies more interesting things; therefore, it makes sense that the designations we apply follow no clear patterns. Long names and short names encompass different objects of all popularity levels, but *do innate physical characteristics conform to the same spread of popularity?* 
+
+## Physical Properties
+
+For our purposes, we defined physical properties into purely quantitative observable properties, including distance, mass, and spectral type[^6], among others. 
+
+What we discovered was beyond what any of us imagined; among every object, every property, every scale, every perceivable we uncovered... there was no correlation. Figure 10 displays two properties we examined among exoplanets, planet radius and planet masses, with the values spread out randomly. This could be explained by most objects being so far from Earth that differences in mass or radius are impossible to determine by eye, and even through pictures the planets are individually captured such that it’s difficult to compare relative characteristics. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_10.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 10: Select physical characteristics vs. viewcounts on a logarithmic scale
+</div>
+
+After reviewing color, name, and physical properties, it is clear that something as complicated as popularity can’t be encapsulated by something as static as a single property. A star in our galaxy might look cool in the sky, but so do the hundreds of others around it. One object may have a short name, but a far more popular one could have a longer one. In the vast vacuum of space, there is an abundance of objects: bright ones, dim ones, large ones, and small ones. With so much variability, it would be an impossibility for any specific property to solely govern our interest in these objects. Moreover, because there are so many objects, most have little to no views per day, which makes it difficult to identify patterns between properties of the object and popularity.
+
+During our analysis, we noticed that some objects occasionally experienced major spikes in views. We suspected that media, news, and curiosity could be causes of these fleeting periods of social interest, and shifted our investigation to distinguish between perpetual and temporary popularity. What causes an object to be one or the other, and what causes temporary popularity?
+
+## The Shuttles, the Cameras, and the Future
+
+Instead of focusing on static properties, we examined *when* objects were popular, and why. We expanded our study to analyze fluctuations in view count in our celestial dataset, sorting out objects that were perpetually popular and those with temporary spotlights. 
+
+### Perpetually Popular Objects
+
+Objects are perpetually popular if they *always* have relatively high viewcounts[^7]. Unlike with static properties, some trends emerged among these perpetually popular objects: 
+
+* Unsurprisingly, objects we all know and love like Earth, Mars, Venus, and the Moon are perpetually popular, because they are members of our solar system. 
+* Objects that strike scientists as interesting, including potentially habitable planets and moons in our solar system (often with their own missions planned), draw consistent attention.
+* Pioneers or superlatives such as the first discovered asteroid, Ceres; the first discovered dwarf planet, Pluto; the largest moon in the solar system, Ganymede; and the first discovered Earth-like exoplanet, Kepler-22b, earned their status as celestial celebrities. 
+* Frequently photographed objects included as “astronomy photographs of the day” (like Polaris, Betelgeuse, and the Pillars of Creation).[^8]
+
+These categories are not exhaustive, but it's clear that the most popular objects are of cosmic importance to us: those in our vicinity, of high scientific value, known for centuries, or whose popularity is bolstered by organizations like NASA. While this all makes sense, it isn’t very exciting. The idea of temporary popularity, however, enables us to study virality. 
+
+### Temporarily Popular Objects
+
+Our world moves fast. Hundreds of thousands of images are spread around the internet in a day. We are bombarded with bursts of viral content. Consequently, we decided to study the causes of temporary popularity in stellar objects.
+
+Sometimes object views spiked because of competitions like Science Olympiad, sometimes because of news from astronomical breakthroughs or events, sometimes because they were visible from Earth, and sometimes because media like YouTube videos and Instagram reels cause their subjects to go viral. 
+
+#### Science Olympiad
+
+Annually, middle- and high-school students have the opportunity to compete in Science Olympiad, a science-based competition covering topics from food science to experimental physics to astronomy. For the astronomy section of the competition, the official Science Olympiad organization publishes a list of celestial objects for students to study, and modifies the list from year to year. We suspected that years where celestial objects were designated as Science Olympiad objects would result in higher interest during the Science Olympiad season. 
+
+To approach this, we compiled all the celestial objects listed explicitly in Science Olympiad rules manuals for every season between January 2020-2021 and 2026-2027. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_11.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 11: Total Page Views for Science Olympiad vs Non-Science Olympiad Stars
+</div>
+
+As seen in Figure 11, objects designated as key celestial bodies of study for Science Olympiad events were viewed on several orders of magnitude more than others. For some objects, such as Aiolos, this effect could be attributed to a spike in visits to that object’s page during that Science Olympiad season:
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_12.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 12: Wikipedia Page Views of Aiolos Over Time
+</div>
+
+<div className="flex mx-auto max-w-[92vw] w-[50%]">
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_13.png"
+    alt=""
+    className=""
+/>
+</div>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 13: Aiolos
+</div>
+
+Unfortunately, Science Olympiad generally does not explain the popularity of most objects. Most commonly, we found viewcount distributions similar to Mira’s:
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_14.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 14: Wikipedia Page Views of Mira Over Time
+</div>
+
+The two most prominent spikes in Mira’s viewership occurred outside the seasons that it was a Science Olympiad object; the most likely explanation for both instances are astronomical events of interest to researchers and space buffs happening at those times.[^9]
+
+There are two plausible explanations for why Mira and other stars do not visibly change in popularity during Science Olympiad seasons. First, because Science Olympiad competitors take notes on their research, they don’t need to constantly revisit the Wikipedia page, especially for specific information that broader Wikipedia pages may not cover. Second, as previously seen in Figure 11, Science Olympiad objects are already inherently popular, and could be chosen intentionally so there is enough information about them; thus, any increases in viewership due to Science Olympiad are dwarfed by pre-existing interest from the general public. Stellar objects are not popular because they are in Science Olympiad—they are chosen by Science Olympiad because they are popular. 
+
+While competitions may not have significantly increased the popularity of lesser known astronomical objects, some of the most interesting data we obtained was through the impacts of scientific discoveries and videos.
+
+#### Mars Rover + Venus Phosphine Discovery & Viewing Event
+
+Spikes in Wikipedia page view counts were not restricted to objects with low popularity. Even perpetually popular objects still experienced extreme viewership spikes, most notably Mars and Venus. Mars’s viewcount spiked both for the discovery that Mars once had flowing water on its surface and for the Perseverance rover’s landing, while Venus’s viewcount may have spiked because of the discovery of phosphine[^10] in its atmosphere. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_15.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 15: Wikipedia Page Views of Mars
+</div>
+
+The discovery of water on Mars’s surface in 2015 and the launch of the Perseverance rover in 2021 were both huge events, with news organizations from across the country, including ABC, NBC, and CBS news, covering both stories in depth. During the first few days that the Perseverance drove around Mars, NASA even released 360-degree panoramics which undoubtedly contributed to its virality.
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_16.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 16: Wikipedia Page Views of Venus
+</div>
+
+Unlike Mars, two simultaneous events contribute to Venus’s biggest observed spike[^11]: the discovery of phosphine on Venus and its appearance alongside a crescent moon, with footage recorded by BBC and other outlets posting instructions to view the event. It is inconclusive whether or not NASA’s findings of potential life could cause such pertinent spikes in viewcounts, as discoveries of phosphine in the atmospheres of Jupiter and Saturn did not produce spikes of such magnitudes. Among the celebrities in our solar system (and most others), view counts stay mostly stable; spikes only occur when something *big* happens—big enough to warrant the attention and views of hundreds of thousands of curious viewers.
+
+What all of these events did have in common, however, was media influence. In turn, media coverage tended to highlight findings related to planet habitability, perhaps geared toward the question of *what exactly is out there?* While a qualitative value was never placed on media exposure, objects with moments in the media’s spotlight tend to see greatly increased popularity. Perhaps stories involving life are most popular because they are covered by the media; this led us to consider if pop culture virality could explain sudden bursts in celestial celebrity popularity.
+
+#### YouTube
+
+YouTube videos exploring habitable exoplanets also provided interesting results[^12]. With temporary popularity, potentially habitable planets interest the most people. One video with particularly dramatic results was Kyplanet’s [Investigating Every Potentially Habitable Exoplanet]( https://www.youtube.com/watch?v=ejg7fAbmlf4), which discussed 22 potentially habitable exoplanets. Some well known planets, such as members of the TRAPPIST and Kepler systems, did not show dramatic spikes, but lesser known planets that had more than 5 minutes of screentime had exciting results. 
+
+Though Wikipedia page views had their issues[^13], they still revealed pertinent information; the red box highlights the three months immediately after the publication of the videos; Gliese 667, GJ 1061, and Kepler 442-b displayed the greatest spikes in popularity following Kyplanet’s videos’s release, with their spikes aligning in the same time frame, all spiking to over 220% of their previous weekly averages. Gliese 667 had a clear spike of 361% from its usual viewcounts around a month after the video's publication and another spike shortly after, though we attribute its second spike to an [Instagram reel](https://www.instagram.com/reels/DXR6w-pkbJc/) by “Galaxy”. Other planets such as GJ 1061 had approximately a 708% increase[^14] in viewership. 
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_17_hd.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 17: Wikipedia Page Views of GJ 1061 b
+</div>
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_18_hd.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 18: Wikipedia Page Views of Gliese 667
+</div>
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_19_hd.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 19: Wikipedia Page Views of Kepler-442 b
+</div>
+
+A similar story surrounds TOI-1452b, whose popularity spiked first as a result of Kyplanet’s video and later again by a short from the same Instagram account. This data surprised us because of the magnitude of observed spikes: starting from approximately the same baseline, no other object broke 1,000 views; this one had 8,761 at its peak.
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_20_hd.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 20: Wikipedia Page Views of TOI-1452 b
+</div>
+
+The most dramatic celestial body popularity jump due to media that we observed was from none other than Kurzgesagt – In a Nutshell, a channel with 28 million subscribers who have published astronomy videos for a decade. In their video “[Why Earth Sucks Compared to the Planet Hestia](https://www.youtube.com/watch?v=8qQW4LTWgtc),” garnering 8.4 million views, they discussed the habitability of the asteroid 46 Hestia, whose viewcount graph is shown below.
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_21.png"
+    alt=""
+    className=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 21: Wikipedia Page Views of 46 Hestia
+</div>
+
+We appear to be naturally drawn to habitable planets that we know little about, leading us to wonder if academic circles focused on celestial objects like these also centered around the same types of objects that the general public was fascinated with.
+
+## The Science
+
+Moving to academia, we explored the possibility that the general population may be indifferent to objects scientists are interested in. First, we looked into which properties captured researchers; using data from arXiv’s[^15] planetary astrophysics category, we examined 1,400 abstracts on exoplanets and searched for the most popular physical properties. Scientists seemed particularly interested in “atmosphere,” with over 51% of papers mentioning it. Until 2024, the general public’s interest, “habitability,” had the lowest interest among scientists—however, scientific interest has been on the rise since, climbing to 23% in 2026, perhaps indicating a common interest among astronomers and the general public.[^16]
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_22.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 22: Share of sampled arXiv papers (2020–2026) mentioning each physical property in their title or abstract
+</div>
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_23.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 23: Percentage of Research of Different Properties over Time
+</div>
+
+Additionally, we found that a planet’s discovery method impacted its popularity within the scientific community. Among the most popular quartile, scientists discovered most exoplanets (72%) with transit methods[^17], while the bottom quartile planets were discovered largely with radial velocity (57%).[^18]
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_24.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 24: Discovery method for the least-studied, middle, and most-studied exoplanets 
+</div>
+
+Intuitively, it makes sense that objects detected via transit are more studied. Because of radial velocity’s limitations, it is primarily only useful for detecting large planets ([Wang and Ge](https://arxiv.org/pdf/1107.4720)), while transit methods are far more effective at identifying Earth-like planets important in the study of habitability ([Winn](https://arxiv.org/html/2410.12905v1)). Exoplanets discovered through transit are likely, on average, more useful to scientists because there is more available information and because of their potential in habitability studies. 
+
+Lastly, *how did scientists' interests compare to those of the general public?* The public’s favorite planets are potentially habitable planets like Kepler-440b, which almost no scientists mention by name. Contrarily, scientists’ favorites are hot Jupiters like WASP-52b, which are useful for measurements but barely viewed on Wikipedia.
+
+<ImageLoader
+    imagePath="public/images/FA26/cosmic-celebrities/Fig_25.png"
+    alt=""
+/>
+<div className="text-xs text-center mt-[-20px] text-gray-400">
+Fig. 25: Wikipedia Viewcounts vs Number of Citations for Exoplanets
+</div>
+
+Comparing the number of citations, a measure of how impactful a research paper is to the rest of the scientific community, to the number of Wikipedia views an article obtained, there is almost no correlation between the two—perhaps the most statistically jarring graph from our entire study! The divergence between scientists and the general public may be in part because astronomy research encompasses numerous unsolved mysteries of the universe, while the general public tends to focus on habitability due to its immediate relevance to human life.
+
+## Shortcomings and Future Improvements
+
+Looking through our results and shortcomings, there are very clearly some future avenues for study and improvements to make. The biggest issue we encountered was deciding how we quantify popularity. We navigated many different routines, including: google search trends, Wikipedia page views, and research papers, each with their own limitations.
+
+**Google Search Trends**: When an object catches a viewer’s attention, the next step would be to simply search it. But Google trends was our most limited resource as:
+
+* Google search trends publish search traffic over time relative to each other on a scale of 0-100 instead of providing a concrete number of searches. 
+* Comparing smaller objects presented an issue, as Google trends did not accurately reflect their fluctuations. Similarly, comparing smaller objects to larger objects usually resulted in no meaningful data as the more popular object would dominate Google Trends’s relativistic view. 
+* The body of interest may be related to other topics, for example: “Ceres” can refer to the asteroid, the Roman goddess of harvest, or a city in California. Google Trends allows searches for specific types like “Ceres (Dwarf Planet)” but it is unclear how Google groups a given search into these subtypes. 
+
+**Wikipedia Page Views**: Unlike Google searches, the number of clicks a Wikipedia article receives is directly measured; however, like Google Trends, some major limitations are apparent:
+
+* Google’s AI summary can summarize a Wikipedia article, causing casual readers to be disincentivized from clicking on the article itself as they already learned a sufficient amount of information. As Google’s AI summary becomes more powerful, we suspect that viewership of these celestial articles will decrease.
+* Wikipedia pages created after the beginning of our study’s time range would decrease the cumulative page views of that object. “Red links,” or links without a corresponding article, also imply the existence of researched celestial bodies that do not have Wikipedia pages. 
+* Wikipedia page views are counted each time a page is loaded; these clicks are not differentiated, allowing page views to be inflated by users reloading the page or editors who constantly reload pages while editing. 
+
+**Scientific Papers**: Because of the vast sloughs of data available, these papers provided perhaps the most indepth view on the popularity of exoplanets; however:
+
+* The time constraints of our project limited us to the study of research papers on exoplanets, preventing us from discovering trends among other objects like stars.
+* Querying for data (such as citations) is rate-limited, slowing down our ability to amass data.
+
+## Our Cosmic Celebrities
+
+We navigated through the datasets of physical data, online media, and academia to unravel the causes of cosmic popularity. Instead, we discovered that the popularity of our cosmic celebrities is the culmination of events and discoveries we humans find interesting. Popular objects are bright, but bright objects may not be popular. An object close to us could have thousands of views, but so could one a galaxy away. Some objects may be caught in a positive-popularity spiral, but some may be neglected. 
+
+In our digital world, we are drawn to objects not necessarily because they are ones we can see with our eyes, not because they help us navigate our stormy seas, nor because they are the ones we find the most stunning, but because we discover ones that appeal to our innate interests and spark our imaginations of a science-fiction (for now) world living on a super earth hundreds of light years away. We may not agree with scientists, our interests differing by orders of magnitude, but *all* of us are interested in what we can learn, see, and discover among the vast expanse of the final frontier. 
+
+So, with popular objects dominating our field of view and dictating the future of our astronomical progression, *why are certain astronomical objects popular?* Why did the Lemon Nebula’s view count more than double on a random day?[^19] There is no one answer. What transforms an object from a speck in the sky to a cosmic celebrity is not necessarily a bright color or unique name, but rather the curiosity and drive of a smaller group built up to galvanize interest in a broader audience. 
+
+Most importantly, the objects we view are not cosmic celebrities just because of the viewcounts we observed—they are *our* cosmic celebrities because they are objects we love. A social phenomenon as complicated as popularity is perhaps not to be defined through numbers, but rather through the moments that we observe and act upon ourselves. 
+
+
+[^1]: Science Olympiad is a grade school competition where students compete in events centered around scientific fields of study, such as astronomy.
+[^2]: We defined an object with a ‘spike’ to be an object whose view count surged by over 250% in one week.
+[^3]: Our scope includes a batch of hand selected YouTube videos, though we did extend to some studies of instagram reels as well. Perhaps the team had too much fun scrolling during that segment, though.
+[^4]: Ceres was the first asteroid discovered, while Vesta was the fourth, both in the 1800s. They are the largest objects in our asteroid belts and have *not* changed since their formation 4.5 billion years ago, leading to many scientists studying them to understand our early solar system. 
+[^5]: Betelgeuse is much more popular than Proxima Centauri! But many more stars have 10 character names than 16 character names, allowing Proxima Centauri to pull up the average of 16 character names more than Betelguse can pull up the average of 10 character names. 
+[^6]: The spectral type of a star categorizes a star’s light absorption spectrum and temperature. 
+[^7]: Objects with relatively high viewcounts had a median in the 98th percentile and exceeded or matched this median for more than 75% of the time.
+[^8]: Some readers might notice that these objects were all *already* popular. And they’re right! The astronomy photographs of the day have created its own positive feedback loop, where features that received a lot of attention are re-selected on future days in the hopes of achieving higher engagement.
+[^9]: For instance, in July 2023, one of the biggest observed spikes, Mira was visible in the sky.  
+[^10]: Phosphine is a potential sign of life because it is difficult to create naturally without biological processes, though it does not form exclusively in the presence of life, which has been a hotly debated topic among scientists. 
+[^11]: Though it is impossible to determine the relative contributions of each event with our current methodology. 
+[^12]: Videos focused on other extremities like “most rings”, “most suns”, or “hottest days” did not yield such significant results.
+[^13]: As documented in our limitations section.
+[^14]: GJ 1061 was never so popular to begin with, so a larger spike is expected as even a few views can greatly spike the viewcounts.
+[^15]: A free open source repository of millions of scholarly articles.
+[^16]: This may, in part, be because atmosphere can be involved in many different types of study, while habitability only appears in relatively few.  
+[^17]: Transit detects exoplanets by measuring the decrease in a star's apparent brightness when a planet passes in front of it. 
+[^18]: Radial velocity measures the wobble in a star’s position caused by an orbiting body, though it usually only gives a minimum for mass and orbit, omitting most other properties. 
+[^19]: There is actually no clear reason for the spike we observed! Many spikes, like those seen from the Lemon Nebula, still remain an enigma to us. 
